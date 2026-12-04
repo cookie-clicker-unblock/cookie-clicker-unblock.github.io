@@ -1,0 +1,13 @@
+/*
+
+Custom style
+
+You can override the default class or style here
+
+This file will not be overwritten by the updater
+
+*/
+
+/* Site-wide typography; preserve icon font families. */
+body, button, input, select, textarea { font-family: 'DM Sans', system-ui, -apple-system, 'Segoe UI', sans-serif; }
+h1, h2, h3, h4, h5, h6, .site-title { font-family: 'DM Sans', system-ui, sans-serif; font-weight: 700; }
